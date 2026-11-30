@@ -6,8 +6,17 @@ Create two terminal to run the application
 Client and Server
 
 <!-- .env -->
-Create a dotenv in Server root folder
-add a key MONGODB_URI = <your mongodb uri>
+Create a dotenv in Server root and Client root folder
+
+# CLient
+add the client as well as server endpoints respectively with port to connect
+Client .env -->
+ VITE_API_BASE = <Server running port address eg http://localhost:6001/>
+# server
+Server .env -->
+CLIENT_URI = <Client running port address eg http://localhost:5173"/>
+MONGODB_URI = <Mongodb uri>
+PORT = 4000
 
 
 <!-- Running the application -->
@@ -20,6 +29,8 @@ To run Server
 cd ./Server
 npm install
 npm run dev
+
+
 
 <!-- for authentication -->
 for role based Features we can add the email passowrd with roles. Based upon the roles the set of restrication can be provided using midleware 
